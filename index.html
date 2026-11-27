@@ -7,9 +7,10 @@
 <meta name="description" content="Arabian Build Cabinetry (ABC Cabinet) — custom kitchens, wardrobes and cabinetry designed, made and installed in Amman, Jordan. مطابخ وخزائن حسب الطلب في عمّان.">
 <meta property="og:title" content="Arabian Build Cabinetry — Custom Kitchens in Amman">
 <meta property="og:description" content="Designed, made and installed by ABC Cabinetry. 12 years of craftsmanship.">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:image" content="https://arabianbuildcabinetry.com/og-image.jpg">
 <meta name="theme-color" content="#1f1d1b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f1d1b'/%3E%3Cpath d='M14 54V30a18 18 0 0 1 36 0v24' fill='none' stroke='%23c6a15b' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -52,7 +53,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-
 header.solid{background:rgba(31,29,27,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px;color:#fff}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:42px;height:42px}
+.brand-mark{width:38px;height:45px;object-fit:contain}
 .brand-name{line-height:1.1}
 .brand-name b{display:block;font-family:"Playfair Display",serif;font-size:1.15rem;letter-spacing:.02em;color:#fff}
 .brand-name small{font-family:"Inter",sans-serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
@@ -63,7 +64,7 @@ header.solid{background:rgba(31,29,27,.94);backdrop-filter:blur(10px);box-shadow
 .lang:hover{border-color:var(--gold);color:var(--gold-2)}
 .menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--ink);overflow:hidden}
-.hero-bg{position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(20,18,16,.55) 0%,rgba(20,18,16,.25) 40%,rgba(20,18,16,.92) 100%),url("images/hero.jpg"),radial-gradient(120% 80% at 70% 20%,#5a4a36 0%,#2b2621 55%,#1a1816 100%);background-size:cover;background-position:center;transform:scale(1.04);animation:drift 18s ease-out forwards}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(20,18,16,.55) 0%,rgba(20,18,16,.25) 40%,rgba(20,18,16,.92) 100%),url("hero.jpg"),radial-gradient(120% 80% at 70% 20%,#5a4a36 0%,#2b2621 55%,#1a1816 100%);background-size:cover;background-position:center;transform:scale(1.04);animation:drift 18s ease-out forwards}
 @keyframes drift{to{transform:scale(1)}}
 .hero-lines{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 119px,rgba(198,161,91,.06) 119px 120px);pointer-events:none}
 .hero-inner{position:relative;padding:140px 20px 90px;width:100%}
@@ -92,7 +93,7 @@ section{padding:110px 0}
 .g:nth-child(1){grid-column:span 4;grid-row:span 2}
 .g:nth-child(2){grid-column:span 2;grid-row:span 1}
 .g:nth-child(3){grid-column:span 2;grid-row:span 1}
-.g:nth-child(4){grid-column:span 2;grid-row:span 2}
+.g:nth-child(4){grid-column:span 2;grid-row:span 1}
 .g:nth-child(5){grid-column:span 2;grid-row:span 1}
 .g:nth-child(6){grid-column:span 2;grid-row:span 1}
 .g:nth-child(7){grid-column:span 2;grid-row:span 1}
@@ -100,14 +101,14 @@ section{padding:110px 0}
 .g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6));opacity:.8;transition:opacity .3s}
 .g:hover::after{opacity:1}
 .g span{position:absolute;bottom:14px;inset-inline-start:16px;z-index:1;font-size:.9rem;font-weight:500}
-.g-1{background-image:url("images/project-1.jpg"),linear-gradient(135deg,#6b5640,#2e2822)}
-.g-2{background-image:url("images/project-2.jpg"),linear-gradient(135deg,#d9d2c6,#8d8476)}
-.g-3{background-image:url("images/project-3.jpg"),linear-gradient(135deg,#4a4540,#1f1d1b)}
-.g-4{background-image:url("images/project-4.jpg"),linear-gradient(160deg,#8a6e4b,#3a2e22)}
-.g-5{background-image:url("images/project-5.jpg"),linear-gradient(135deg,#efe9df,#a79c8c)}
-.g-6{background-image:url("images/project-6.jpg"),linear-gradient(135deg,#5d544a,#2a2622)}
-.g-7{background-image:url("images/project-7.jpg"),linear-gradient(135deg,#b39874,#5a4734)}
-.g-8{background-image:url("images/project-8.jpg"),linear-gradient(135deg,#3d3a36,#171614)}
+.g-1{background-image:url("project-1.jpg"),linear-gradient(135deg,#6b5640,#2e2822)}
+.g-2{background-image:url("project-2.jpg"),linear-gradient(135deg,#d9d2c6,#8d8476)}
+.g-3{background-image:url("project-3.jpg"),linear-gradient(135deg,#4a4540,#1f1d1b)}
+.g-4{background-image:url("project-4.jpg"),linear-gradient(160deg,#8a6e4b,#3a2e22)}
+.g-5{background-image:url("project-5.jpg"),linear-gradient(135deg,#efe9df,#a79c8c)}
+.g-6{background-image:url("project-6.jpg"),linear-gradient(135deg,#5d544a,#2a2622)}
+.g-7{background-image:url("project-7.jpg"),linear-gradient(135deg,#b39874,#5a4734)}
+.g-8{background-image:url("project-8.jpg"),linear-gradient(135deg,#3d3a36,#171614)}
 .process{background:var(--sand)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;counter-reset:s}
 .step{position:relative;padding:0 22px 0 0;counter-increment:s}
@@ -119,7 +120,7 @@ html[data-l="en"] .step{padding:0 22px 0 0}
 .step p{color:var(--muted);font-size:.95rem}
 .why{background:var(--paper)}
 .why-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
-.why-img{aspect-ratio:4/5;border-radius:var(--radius);background-image:url("images/workshop.jpg"),linear-gradient(150deg,#7a6247,#2b2520);background-size:cover;background-position:center;position:relative}
+.why-img{aspect-ratio:4/5;border-radius:var(--radius);background:url("workshop.jpg") center/cover no-repeat,url("logo-full.png") center/64% no-repeat,radial-gradient(circle at 50% 45%,#fbf6ee,#efe5d4);border:1px solid var(--line);position:relative}
 .why-badge{position:absolute;bottom:-26px;inset-inline-end:-18px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:22px 26px;box-shadow:0 20px 40px -18px rgba(0,0,0,.5)}
 .why-badge b{display:block;font-family:"Playfair Display",serif;font-size:2.6rem;color:var(--gold);line-height:1}
 .why-badge span{font-size:.9rem;opacity:.8}
@@ -180,7 +181,7 @@ section{padding:80px 0}
 <header id="top">
 <div class="wrap nav">
 <a href="#" class="brand" aria-label="Arabian Build Cabinetry">
-<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 58V30a22 22 0 0 1 44 0v28" fill="none" stroke="#c6a15b" stroke-width="3"/><path d="M17 58V31a15 15 0 0 1 30 0v27" fill="none" stroke="#c6a15b" stroke-width="1.2" opacity=".6"/><text x="32" y="45" text-anchor="middle" font-family="Playfair Display,serif" font-size="13" font-weight="700" fill="#fff">ABC</text></svg>
+<img class="brand-mark" src="logo-mark.png" alt="ABC" width="38" height="45">
 <span class="brand-name"><b>ABCabinetry</b><small>Arabian Build Cabinetry</small></span>
 </a>
 <nav class="links" id="links">
@@ -232,20 +233,18 @@ section{padding:80px 0}
 <div class="work-head">
 <div>
 <span class="eyebrow reveal"><span class="ar">أعمالنا</span><span class="en">Our work</span></span>
-<h2 class="serif reveal"><span class="ar">مشاريع نفّذناها في عمّان</span><span class="en">Recent projects in Amman</span></h2>
-<p class="lead reveal"><span class="ar">صور حقيقية من مطابخ صمّمناها وصنّعناها وركّبناها.</span><span class="en">Real photos from kitchens we designed, built and installed.</span></p>
+<h2 class="serif reveal"><span class="ar">مشروع مميّز في عمّان</span><span class="en">Featured project in Amman</span></h2>
+<p class="lead reveal"><span class="ar">صور حقيقية من مطبخ صمّمناه وصنّعناه وركّبناه — ومشاريع جديدة قريباً.</span><span class="en">Real photos from a kitchen we designed, built and installed — more projects coming soon.</span></p>
 </div>
 <a class="btn btn-ghost reveal" href="https://www.instagram.com/arabianbuildcabinetry/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><span class="ar">المزيد على إنستغرام</span><span class="en">More on Instagram</span></a>
 </div>
 <div class="gallery" id="gallery">
-<div class="g g-1 reveal"><span class="ar">مطبخ بخشب طبيعي ولمعة عالية</span><span class="en">Wood-grain &amp; high gloss</span></div>
-<div class="g g-2 reveal"><span class="ar">خزائن عرض مضيئة</span><span class="en">Lit glass display</span></div>
-<div class="g g-3 reveal"><span class="ar">تفاصيل بدون مقابض</span><span class="en">Handleless details</span></div>
-<div class="g g-4 reveal"><span class="ar">وحدات طويلة</span><span class="en">Tall units</span></div>
-<div class="g g-5 reveal"><span class="ar">مطبخ بلون فاتح</span><span class="en">Light &amp; airy</span></div>
-<div class="g g-6 reveal"><span class="ar">إضاءة مخفية</span><span class="en">Hidden lighting</span></div>
-<div class="g g-7 reveal"><span class="ar">خزائن ملابس</span><span class="en">Wardrobes</span></div>
-<div class="g g-8 reveal"><span class="ar">تشطيب داكن</span><span class="en">Dark finish</span></div>
+<div class="g g-1 reveal"><span class="ar">المطبخ كاملاً</span><span class="en">The finished kitchen</span></div>
+<div class="g g-2 reveal"><span class="ar">خزائن عرض زجاجية مضيئة</span><span class="en">Lit glass display cabinets</span></div>
+<div class="g g-3 reveal"><span class="ar">خزائن علوية بدون مقابض</span><span class="en">Handleless high-gloss uppers</span></div>
+<div class="g g-4 reveal"><span class="ar">وحدات طويلة بلمسة خشبية</span><span class="en">Wood-grain tall units</span></div>
+<div class="g g-5 reveal"><span class="ar">إضاءة مخفية</span><span class="en">Integrated lighting</span></div>
+<div class="g g-6 reveal"><span class="ar">تفاصيل التشطيب</span><span class="en">Finishing details</span></div>
 </div>
 </div>
 </section>
